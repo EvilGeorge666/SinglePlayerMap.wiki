@@ -2,11 +2,13 @@ The first step in designing my first person map is coming up with an overall the
 
 The main theme of my first person map is that the player has been devoured by a giant beast and must kill it from the inside. 
 
-Where is this place in the world?
+1. Where is this place in the world?
 The map takes place inside a giant beast attacking a small, rural town.
 
-What happened here recently?
+2. What happened here recently?
 The beast has attacked this small town and has devoured it's citizens, including the player.
+
+3.
 
 
 
