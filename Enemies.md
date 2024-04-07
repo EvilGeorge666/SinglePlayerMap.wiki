@@ -4,6 +4,6 @@ For the enemies in my map, I chose to stick with Quake enemies because it is muc
 
 # Melee Enemies:
 
-#Swarm Enemies:
+# Swarm Enemies:
 
-Heavy Enemy:
+# Heavy Enemy:
