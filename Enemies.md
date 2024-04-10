@@ -18,9 +18,6 @@ Swarm enemies are enemies that are easy to kill and don't do much damage. They a
 ![Screenshot 2024-04-07 144343](https://github.com/EvilGeorge666/SinglePlayerMap/assets/97815658/75f394d0-0ce8-4f14-b942-b7f83fe4cdfa)
 Zombies(land swarmer)
 
-![Screenshot 2024-04-07 144139](https://github.com/EvilGeorge666/SinglePlayerMap/assets/97815658/c16e52cc-dc08-4696-a9cc-d232a1cd575a)
-Rotfish(underwater swarmer)
-
 # Heavy Enemy:
 Heavy enemies are enemies that take a lot of damage as well as deal a lot of damage to the player. They are best as standalones to not overwhelm the player. They also make great mini bosses.
 
