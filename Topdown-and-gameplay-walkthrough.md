@@ -9,3 +9,14 @@
 7. The player reaches the top of the spiral and fights off a ranged enemy. After defeating the enemy, the player collects the key.
 8. The player travels back to the yellow door and unlocks it with the key. Once the player goes through the door, they move onto the next area.
 9(Optional). If the player finds the bio suit, they can swim through the slime and find the secret area. This secret area will contain special powerups.
+
+# Large Tunnel
+![QuakeMap2](https://github.com/EvilGeorge666/SinglePlayerMap/assets/97815658/760a09ee-7420-4799-938c-054f9854acab)
+1. The player starts here. They must first avoid some falling spikes. 
+2. The player encounters a melee enemy. After that, they encounter a swarm of zombies they must use their grenade launcher on. 
+3. The player must dodge a few more falling spikes and then turn the corner to encounter a melee enemy.
+4. The player encounters a ranged enemy on a platform surrounded by slime. The player must kill the ranged enemy then jump onto the platform in the middle of slime and then jump across to the other side. When the player gets onto the other side, they are confronted by a melee enemy.
+5. The player turns the corner and comes across a swarm of zombies. After killing the zombies, they travel down the hall and come across a melee enemy.
+6. The player must avoid sliding spikes that will push the player into the slime.
+7. Once the player past the spikes and turn the corner, They are greeted by a swarm of zombies. After the zombies, they encounter a melee enemy.
+8. The player must fight one more melee enemy before being able to leave the area.
