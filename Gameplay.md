@@ -11,6 +11,6 @@ Lastly, I added some secret areas that had useful powerups that made the map muc
 ![Screenshot 2024-04-30 210735](https://github.com/EvilGeorge666/SinglePlayerMap/assets/97815658/010f4c49-7310-4a34-b305-10909034b007)
 
 # Walkthrough:
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://youtu.be/GgdgOeZMshw)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/GgdgOeZMshw/0.jpg)](https://youtu.be/GgdgOeZMshw)
 
 
