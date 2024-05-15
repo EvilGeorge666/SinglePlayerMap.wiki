@@ -1,0 +1,14 @@
+After adding textures and lighting to my map, I decided to playtest this new iteration of my map. In this playtesting, I am mainly focusing on feedback surrounding the lighting and textures. Some key areas of interest include how does the textures and lighting enhance the theme of the map, Does the lighting and textures help guide the player, can the lighting and textures be distracting? Despite the focus on textures, I also want feedback on gameplay aspects. I created a form with questions about the theme, lighting, and textures as well as providing an open question about their final thoughts. This allows them to provide feedback in any aspects of my map that wasn't covered in the other questions. I had five players playtest my map and fill out this form.
+# Responses
+![Screenshot 2024-05-15 130047](https://github.com/EvilGeorge666/SinglePlayerMap/assets/97815658/1193a2d2-93a6-4f6e-b09f-fbac0489c589)
+![Screenshot 2024-05-15 130203](https://github.com/EvilGeorge666/SinglePlayerMap/assets/97815658/67d65aa0-3f47-4a09-8912-b6114dc6e3ea)
+![Screenshot 2024-05-15 130218](https://github.com/EvilGeorge666/SinglePlayerMap/assets/97815658/e3d669b7-3832-4fb6-bf7e-e39651d476ee)
+Most of the complaints are centered around the textures and lighting. A lot of the players complaints come from the textures being to bright, specifically, the red flesh texture. They also felt that the lighting was very flat and everything looked the same. They felt lost and the lighting and textures didn't help guide them. Interesting enough, I got less complaints about getting lost when in my last playtest when there were no textures or lighting. Some of the problem outside of the lighting and textures include the boats being to slow, and complaints about the difficulty spikes. I have had complaints about the boats being too slow, but I haven't had much complaints about the difficulty spikes of the level before.
+# Key Takeaways
+* The theming is interesting and cohesive
+* The textures convey the theme very well
+* The red flesh texture is too bright
+* The lighting is bland and doesn't help guide the player or create atmosphere
+* The players were easily lost
+# Iteration Ideas
+In response to the feedback, I will mostly work on the textures and lighting of the map. The major thing I need to focus is to change the bright red textures that I used for a large portion of the map. I am going to darken the textures so that it isn't so bright. I am also going to get rid of the full bright textures since that is what's causing the textures to look so ugly in dark areas. Once I fixed the textures, I will fix up the lighting. Make areas darker and highlight important features with lighting. My main priorities are the texture and lighting. But after I fix those, I might work on other things such as fixing the difficulty spikes and fixing the boats so player don't have to wait as long.
