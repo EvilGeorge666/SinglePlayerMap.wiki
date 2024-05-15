@@ -2,3 +2,4 @@ I made a greybox for my single quake map using the top down maps as references. 
 
 # Greybox Walkthrough:
 [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=_TAY-U9eACg)](https://youtu.be/DMwj0FnFddU)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/DMwj0FnFddU/0.jpg)](https://youtu.be/DMwj0FnFddU)
