@@ -8,7 +8,7 @@ doom2Textures Wad by Robert "Fat Controller" Cruickshank(Conversion) and id Soft
 ![rmq_rotmet wad](https://github.com/EvilGeorge666/SinglePlayerMap/assets/97815658/39815231-2990-428f-86d3-c1c23711cc24)
 RMQ Rotmet Wad by various team members including ijed, Gb and a couple by OTP.
 
-![Uploading alice_tex.rar_alice.wad.jpg…]()
+![alice_tex rar_alice wad](https://github.com/EvilGeorge666/SinglePlayerMap/assets/97815658/69c1e1de-9102-4841-ae05-37b472d9ab52)
 alice_text.rar
 
 All wads were gathered from https://www.quaddicted.com/files/wads/
